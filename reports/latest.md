@@ -1,5 +1,5 @@
 # Daily equity research
-2026-11-29T16:32:07.555143+05:30
+2026-11-30T17:53:47.002132+05:30
 Research and decision support; no order execution.
 
 ## AAPL — INSUFFICIENT DATA
@@ -86,13 +86,13 @@ Price: 358.54 USD | Score: N/A / 100
         "method": "Linear clamp between bad/good thresholds; weights redistributed only within category"
       },
       "valuation": {
-        "score": 4.82,
+        "score": 4.83,
         "maximum": 30,
         "coverage": 0.8333,
         "details": {
           "earnings_yield": {
-            "value": 0.025046018301726675,
-            "quality": 0.31307522877158345,
+            "value": 0.025241255924122765,
+            "quality": 0.31551569905153454,
             "weight": 2
           },
           "fcf_yield": {
@@ -204,11 +204,11 @@ Price: 358.54 USD | Score: N/A / 100
   "valuation": {
     "metrics": {
       "earnings_yield": {
-        "value": 0.025046018301726675,
+        "value": 0.025241255924122765,
         "unit": "ratio",
         "source": "calculated",
         "period": "2026-09-30",
-        "retrieved_at": "2026-11-29T11:02:09.255660+00:00",
+        "retrieved_at": "2026-11-30T12:23:48.513053+00:00",
         "freshness": "derived",
         "formula": "1 / trailing PE",
         "inputs": [
@@ -220,7 +220,7 @@ Price: 358.54 USD | Score: N/A / 100
         "unit": "ratio",
         "source": "calculated",
         "period": "2026-09-30",
-        "retrieved_at": "2026-11-29T11:02:09.255689+00:00",
+        "retrieved_at": "2026-11-30T12:23:48.513082+00:00",
         "freshness": "derived",
         "formula": "annual FCF / market cap",
         "inputs": [
@@ -229,11 +229,11 @@ Price: 358.54 USD | Score: N/A / 100
         ]
       },
       "peg": {
-        "value": 2.941790646472855,
+        "value": 2.9190363028248623,
         "unit": "ratio",
         "source": "calculated",
         "period": "2026-09-30",
-        "retrieved_at": "2026-11-29T11:02:09.255706+00:00",
+        "retrieved_at": "2026-11-30T12:23:48.513095+00:00",
         "freshness": "derived",
         "formula": "PE / historical EPS CAGR in percentage points; historical proxy, not forecast",
         "inputs": [
@@ -301,17 +301,17 @@ Price: 358.54 USD | Score: N/A / 100
     "resistance": 360.8299865722656,
     "entry_range": [
       340.7710769804186,
-      344.88553997620016
+      344.88553997101656
     ],
-    "invalidation": 332.54215098885555,
-    "risk_reward": 0.08808333619050114,
+    "invalidation": 332.54215099922277,
+    "risk_reward": 0.0880833362256263,
     "support_zone": [
-      338.71384548252786,
-      342.8283084783094
+      338.7138454851197,
+      342.82830847571756
     ],
     "resistance_zone": [
-      358.77275507437486,
-      362.8872180701564
+      358.77275507696663,
+      362.8872180675646
     ],
     "method": "Confirmed 5-bar pivots in last 63 sessions; zones ±0.25 ATR; invalidation support - ATR. Swing scenarios, not price forecasts."
   },
@@ -345,7 +345,7 @@ Price: 358.54 USD | Score: N/A / 100
     "expected_session": "2026-11-27",
     "last_session": "2026-11-27",
     "stale": false,
-    "condition": "holiday/weekend",
+    "condition": "closed",
     "calendar": "XNYS",
     "calendar_note": null
   },
@@ -355,17 +355,17 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "USD",
       "source": "Yahoo Finance",
       "period": "2026-11-27T18:00:01+00:00",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": null,
       "inputs": []
     },
     "pe": {
-      "value": 39.926506,
+      "value": 39.61768,
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-11-27T18:00:01+00:00",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -375,7 +375,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-11-27T18:00:01+00:00",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -385,7 +385,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-11-27T18:00:01+00:00",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -395,7 +395,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-11-27T18:00:01+00:00",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -405,7 +405,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "net_income / equity",
       "inputs": [
@@ -418,7 +418,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "net_income / assets",
       "inputs": [
@@ -431,7 +431,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "operating_income / revenue",
       "inputs": [
@@ -444,7 +444,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "net_income / revenue",
       "inputs": [
@@ -457,7 +457,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "USD",
       "source": "Yahoo Finance",
       "period": "2026-11-27T18:00:01+00:00",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -467,7 +467,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "shares",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -479,7 +479,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -489,7 +489,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -499,7 +499,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "USD",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -511,7 +511,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "USD",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -523,7 +523,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "USD",
       "source": "Yahoo Finance",
       "period": "2026-11-27T18:00:01+00:00",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -533,7 +533,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "USD",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -545,7 +545,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "USD",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -557,7 +557,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "debt / equity",
       "inputs": [
@@ -570,7 +570,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "current_assets / current_liabilities",
       "inputs": [
@@ -583,7 +583,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "fcf / net_income",
       "inputs": [
@@ -596,7 +596,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "ebit / interest",
       "inputs": [
@@ -609,7 +609,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "EBIT / (assets - current liabilities)",
       "inputs": [
@@ -623,7 +623,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "USD",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -635,7 +635,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "(revenue_latest / revenue_1y_ago)^(1/1) - 1",
       "inputs": [
@@ -648,7 +648,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "(eps_latest / eps_1y_ago)^(1/1) - 1",
       "inputs": [
@@ -661,7 +661,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "(revenue_latest / revenue_3y_ago)^(1/3) - 1",
       "inputs": [
@@ -674,7 +674,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "(eps_latest / eps_3y_ago)^(1/3) - 1",
       "inputs": [
@@ -687,7 +687,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "(revenue_latest / revenue_5y_ago)^(1/5) - 1",
       "inputs": [
@@ -700,7 +700,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "(eps_latest / eps_5y_ago)^(1/5) - 1",
       "inputs": [
@@ -713,7 +713,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "Profitable annual periods / observed annual periods",
       "inputs": [
@@ -725,7 +725,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "FCF / absolute cash dividends",
       "inputs": [
@@ -738,7 +738,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "std annual net income / abs mean",
       "inputs": [
@@ -750,7 +750,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "mean last 20 adjusted closes",
       "inputs": [
@@ -762,7 +762,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "mean last 50 adjusted closes",
       "inputs": [
@@ -774,7 +774,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "mean last 100 adjusted closes",
       "inputs": [
@@ -782,11 +782,11 @@ Price: 358.54 USD | Score: N/A / 100
       ]
     },
     "sma200": {
-      "value": 304.37779022216796,
+      "value": 304.3777912902832,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "mean last 200 adjusted closes",
       "inputs": [
@@ -794,11 +794,11 @@ Price: 358.54 USD | Score: N/A / 100
       ]
     },
     "ema20": {
-      "value": 349.874777232834,
+      "value": 349.8747772331485,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "EMA span 20",
       "inputs": [
@@ -806,11 +806,11 @@ Price: 358.54 USD | Score: N/A / 100
       ]
     },
     "ema50": {
-      "value": 342.56846966067326,
+      "value": 342.5684696833659,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "EMA span 50",
       "inputs": [
@@ -818,11 +818,11 @@ Price: 358.54 USD | Score: N/A / 100
       ]
     },
     "rsi14": {
-      "value": 60.34703707784473,
+      "value": 60.347037164291386,
       "unit": "ratio",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "Wilder RSI 14; flat market = 50",
       "inputs": [
@@ -830,11 +830,11 @@ Price: 358.54 USD | Score: N/A / 100
       ]
     },
     "macd": {
-      "value": 3.4351856541571806,
+      "value": 3.4351856529323186,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "EMA12 - EMA26",
       "inputs": [
@@ -842,11 +842,11 @@ Price: 358.54 USD | Score: N/A / 100
       ]
     },
     "macd_signal": {
-      "value": 3.212537244823816,
+      "value": 3.212537243029403,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "EMA9 of MACD",
       "inputs": [
@@ -854,11 +854,11 @@ Price: 358.54 USD | Score: N/A / 100
       ]
     },
     "macd_histogram": {
-      "value": 0.2226484093333645,
+      "value": 0.22264840990291557,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "MACD - signal",
       "inputs": [
@@ -866,11 +866,11 @@ Price: 358.54 USD | Score: N/A / 100
       ]
     },
     "bollinger_lower": {
-      "value": 335.7516062811138,
+      "value": 335.7516062811225,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "SMA20 - 2 population std20",
       "inputs": [
@@ -878,11 +878,11 @@ Price: 358.54 USD | Score: N/A / 100
       ]
     },
     "bollinger_upper": {
-      "value": 362.31859330384714,
+      "value": 362.31859330383844,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "SMA20 + 2 population std20",
       "inputs": [
@@ -890,11 +890,11 @@ Price: 358.54 USD | Score: N/A / 100
       ]
     },
     "atr14": {
-      "value": 8.228925991563075,
+      "value": 8.228925981195857,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "Wilder mean true range14",
       "inputs": [
@@ -906,7 +906,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "Latest volume / previous 20 sessions mean",
       "inputs": [
@@ -918,7 +918,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "Maximum adjusted high last 252 sessions",
       "inputs": [
@@ -930,7 +930,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "Minimum adjusted low last 252 sessions",
       "inputs": [
@@ -942,7 +942,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "close / close63 sessions ago - 1",
       "inputs": [
@@ -954,29 +954,19 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "freshness": "fresh",
       "formula": "stock 63-session return factor / benchmark factor - 1; aligned dates",
       "inputs": [
         "adjusted OHLCV"
       ]
     },
-    "dilution_risk": {
+    "capacity_utilization": {
       "value": null,
       "unit": "ratio",
       "source": "Not available from configured providers",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255551+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "historical_pe_min": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255564+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.512957+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -986,147 +976,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Not available from configured providers",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255570+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "capital_adequacy": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255575+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "credit_cost": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255579+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "funding_stability": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255583+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "historical_pe_median": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255592+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "pledge_ratio": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255596+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "promoter_ownership": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255600+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "audit_clear": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255604+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "capacity_utilization": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255608+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "historical_pe_max": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255612+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "normalized_roe": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255616+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "competitive_advantage": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255620+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "concentration_risk": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255624+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "regulatory_exposure": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255628+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "recurring_revenue_ratio": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255632+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.512971+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -1136,7 +986,147 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Not available from configured providers",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255636+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.512976+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "promoter_ownership": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:48.512980+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "funding_stability": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:48.512983+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "credit_cost": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:48.512987+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "concentration_risk": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:48.512990+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "audit_clear": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:48.512995+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "capital_adequacy": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:48.512999+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "recurring_revenue_ratio": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:48.513002+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "historical_pe_median": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:48.513006+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "normalized_roe": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:48.513009+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "competitive_advantage": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:48.513012+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "pledge_ratio": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:48.513015+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "historical_pe_min": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:48.513019+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "dilution_risk": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:48.513022+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "historical_pe_max": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:48.513025+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -1146,17 +1136,27 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "Not available from configured providers",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255640+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.513028+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "regulatory_exposure": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:48.513032+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
     },
     "earnings_yield": {
-      "value": 0.025046018301726675,
+      "value": 0.025241255924122765,
       "unit": "ratio",
       "source": "calculated",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:09.255660+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.513053+00:00",
       "freshness": "derived",
       "formula": "1 / trailing PE",
       "inputs": [
@@ -1168,7 +1168,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "calculated",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:09.255689+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.513082+00:00",
       "freshness": "derived",
       "formula": "annual FCF / market cap",
       "inputs": [
@@ -1177,11 +1177,11 @@ Price: 358.54 USD | Score: N/A / 100
       ]
     },
     "peg": {
-      "value": 2.941790646472855,
+      "value": 2.9190363028248623,
       "unit": "ratio",
       "source": "calculated",
       "period": "2026-09-30",
-      "retrieved_at": "2026-11-29T11:02:09.255706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.513095+00:00",
       "freshness": "derived",
       "formula": "PE / historical EPS CAGR in percentage points; historical proxy, not forecast",
       "inputs": [
@@ -1194,7 +1194,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "DCF scenarios",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.255834+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.513226+00:00",
       "freshness": "derived",
       "formula": "1 - price/base fair value",
       "inputs": [
@@ -1208,7 +1208,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "adjusted OHLCV derived",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.255853+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.513241+00:00",
       "freshness": "derived",
       "formula": "price > SMA50",
       "inputs": []
@@ -1218,7 +1218,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "adjusted OHLCV derived",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.255862+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.513248+00:00",
       "freshness": "derived",
       "formula": "price > SMA200",
       "inputs": []
@@ -1228,7 +1228,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "adjusted OHLCV derived",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.255869+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.513254+00:00",
       "freshness": "derived",
       "formula": "MACD histogram > 0",
       "inputs": []
@@ -1238,7 +1238,7 @@ Price: 358.54 USD | Score: N/A / 100
       "unit": "ratio",
       "source": "adjusted OHLCV derived",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.255875+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.513260+00:00",
       "freshness": "derived",
       "formula": "last completed weekly close > weekly SMA20",
       "inputs": []
@@ -1248,7 +1248,7 @@ Price: 358.54 USD | Score: N/A / 100
     {
       "period": "2026-09-30",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "currency": "USD",
       "revenue": 478834000000.0,
       "net_income": 132175000000.0,
@@ -1272,7 +1272,7 @@ Price: 358.54 USD | Score: N/A / 100
     {
       "period": "2025-09-30",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "currency": "USD",
       "revenue": 416161000000.0,
       "net_income": 112010000000.0,
@@ -1296,7 +1296,7 @@ Price: 358.54 USD | Score: N/A / 100
     {
       "period": "2024-09-30",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "currency": "USD",
       "revenue": 391035000000.0,
       "net_income": 93736000000.0,
@@ -1320,7 +1320,7 @@ Price: 358.54 USD | Score: N/A / 100
     {
       "period": "2023-09-30",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "currency": "USD",
       "revenue": 383285000000.0,
       "net_income": 96995000000.0,
@@ -1345,7 +1345,7 @@ Price: 358.54 USD | Score: N/A / 100
     {
       "period": "2022-09-30",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:08.027105+00:00",
+      "retrieved_at": "2026-11-30T12:23:47.558166+00:00",
       "currency": "USD",
       "interest": 2931000000.0
     }
@@ -1357,7 +1357,7 @@ Price: 358.54 USD | Score: N/A / 100
   "news_ids": [],
   "converted_prices": {
     "USD": 358.54,
-    "INR": 33340.63383407593
+    "INR": 33100.41269058228
   },
   "changes": {
     "new_news": []
@@ -1374,7 +1374,7 @@ Price: 492.85 USD | Score: 55.87 / 100
   "name": "Microsoft Corporation",
   "price": 492.85,
   "score": 55.87,
-  "fair_value": 99.99736748912113,
+  "fair_value": 99.97805431900618,
   "currency": "USD",
   "price_timestamp": "2026-11-27T18:00:01+00:00",
   "scores": {
@@ -1464,7 +1464,7 @@ Price: 492.85 USD | Score: 55.87 / 100
             "weight": 3
           },
           "margin_of_safety": {
-            "value": -3.928629746714262,
+            "value": -3.9295818303028076,
             "quality": 0,
             "weight": 5
           },
@@ -1575,7 +1575,7 @@ Price: 492.85 USD | Score: 55.87 / 100
         "unit": "ratio",
         "source": "calculated",
         "period": "2026-06-30",
-        "retrieved_at": "2026-11-29T11:02:10.582709+00:00",
+        "retrieved_at": "2026-11-30T12:23:49.285657+00:00",
         "freshness": "derived",
         "formula": "1 / trailing PE",
         "inputs": [
@@ -1587,7 +1587,7 @@ Price: 492.85 USD | Score: 55.87 / 100
         "unit": "ratio",
         "source": "calculated",
         "period": "2026-06-30",
-        "retrieved_at": "2026-11-29T11:02:10.582730+00:00",
+        "retrieved_at": "2026-11-30T12:23:49.285681+00:00",
         "freshness": "derived",
         "formula": "annual FCF / market cap",
         "inputs": [
@@ -1600,7 +1600,7 @@ Price: 492.85 USD | Score: 55.87 / 100
         "unit": "ratio",
         "source": "calculated",
         "period": "2026-06-30",
-        "retrieved_at": "2026-11-29T11:02:10.582748+00:00",
+        "retrieved_at": "2026-11-30T12:23:49.285694+00:00",
         "freshness": "derived",
         "formula": "PE / historical EPS CAGR in percentage points; historical proxy, not forecast",
         "inputs": [
@@ -1611,25 +1611,25 @@ Price: 492.85 USD | Score: 55.87 / 100
     },
     "fair_values": {
       "conservative": {
-        "value": 70.78158865981216,
+        "value": 70.76791813130608,
         "growth": 0.0,
         "discount_rate": 0.14
       },
       "base": {
-        "value": 99.99736748912113,
+        "value": 99.97805431900618,
         "growth": 0.040443958087982956,
         "discount_rate": 0.12
       },
       "optimistic": {
-        "value": 125.33954601155143,
+        "value": 125.3153383345392,
         "growth": 0.040443958087982956,
         "discount_rate": 0.1
       }
     },
-    "margin_of_safety": -3.928629746714262,
+    "margin_of_safety": -3.9295818303028076,
     "accumulation_range": [
-      53.08619149485912,
-      79.9978939912969
+      53.07593859847955,
+      79.98244345520494
     ],
     "verdict": "Overvalued",
     "confidence": "low/model-sensitive",
@@ -1668,17 +1668,17 @@ Price: 492.85 USD | Score: 55.87 / 100
     "resistance": 508.96680204719854,
     "entry_range": [
       490.27291628604013,
-      498.5164343091924
+      498.51643431596057
     ],
-    "invalidation": 473.78588023973566,
-    "risk_reward": 0.8453991574983936,
+    "invalidation": 473.7858802261992,
+    "risk_reward": 0.8453991568981187,
     "support_zone": [
-      486.151157274464,
-      494.39467529761623
+      486.1511572710799,
+      494.39467530100035
     ],
     "resistance_zone": [
-      504.84504303562244,
-      513.0885610587746
+      504.8450430322383,
+      513.0885610621588
     ],
     "method": "Confirmed 5-bar pivots in last 63 sessions; zones ±0.25 ATR; invalidation support - ATR. Swing scenarios, not price forecasts."
   },
@@ -1712,7 +1712,7 @@ Price: 492.85 USD | Score: 55.87 / 100
     "expected_session": "2026-11-27",
     "last_session": "2026-11-27",
     "stale": false,
-    "condition": "holiday/weekend",
+    "condition": "closed",
     "calendar": "XNYS",
     "calendar_note": null
   },
@@ -1722,7 +1722,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "USD",
       "source": "Yahoo Finance",
       "period": "2026-11-27T18:00:01+00:00",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": null,
       "inputs": []
@@ -1732,17 +1732,17 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-11-27T18:00:01+00:00",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
     },
     "forward_pe": {
-      "value": 20.342325,
+      "value": 20.36254,
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-11-27T18:00:01+00:00",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -1752,7 +1752,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-11-27T18:00:01+00:00",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -1762,7 +1762,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-11-27T18:00:01+00:00",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -1772,7 +1772,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "net_income / equity",
       "inputs": [
@@ -1785,7 +1785,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "net_income / assets",
       "inputs": [
@@ -1798,7 +1798,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "operating_income / revenue",
       "inputs": [
@@ -1811,7 +1811,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "net_income / revenue",
       "inputs": [
@@ -1824,17 +1824,17 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "USD",
       "source": "Yahoo Finance",
       "period": "2026-11-27T18:00:01+00:00",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
     },
     "shares": {
-      "value": 7427000000.0,
+      "value": 7428434704.0,
       "unit": "shares",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -1846,7 +1846,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -1856,7 +1856,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -1866,7 +1866,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "USD",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -1878,7 +1878,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "USD",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -1890,7 +1890,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "USD",
       "source": "Yahoo Finance",
       "period": "2026-11-27T18:00:01+00:00",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -1900,7 +1900,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "USD",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -1912,7 +1912,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "USD",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -1924,7 +1924,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "debt / equity",
       "inputs": [
@@ -1937,7 +1937,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "current_assets / current_liabilities",
       "inputs": [
@@ -1950,7 +1950,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "fcf / net_income",
       "inputs": [
@@ -1963,7 +1963,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "ebit / interest",
       "inputs": [
@@ -1976,7 +1976,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "EBIT / (assets - current liabilities)",
       "inputs": [
@@ -1990,7 +1990,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "USD",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -2002,7 +2002,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "(revenue_latest / revenue_1y_ago)^(1/1) - 1",
       "inputs": [
@@ -2015,7 +2015,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "(eps_latest / eps_1y_ago)^(1/1) - 1",
       "inputs": [
@@ -2028,7 +2028,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "(revenue_latest / revenue_3y_ago)^(1/3) - 1",
       "inputs": [
@@ -2041,7 +2041,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "(eps_latest / eps_3y_ago)^(1/3) - 1",
       "inputs": [
@@ -2054,7 +2054,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "(revenue_latest / revenue_5y_ago)^(1/5) - 1",
       "inputs": [
@@ -2067,7 +2067,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "(eps_latest / eps_5y_ago)^(1/5) - 1",
       "inputs": [
@@ -2080,7 +2080,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "Profitable annual periods / observed annual periods",
       "inputs": [
@@ -2092,7 +2092,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "FCF / absolute cash dividends",
       "inputs": [
@@ -2105,7 +2105,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "std annual net income / abs mean",
       "inputs": [
@@ -2117,7 +2117,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "mean last 20 adjusted closes",
       "inputs": [
@@ -2129,7 +2129,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "mean last 50 adjusted closes",
       "inputs": [
@@ -2137,11 +2137,11 @@ Price: 492.85 USD | Score: 55.87 / 100
       ]
     },
     "sma100": {
-      "value": 489.83574310302737,
+      "value": 489.8357421875,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "mean last 100 adjusted closes",
       "inputs": [
@@ -2149,11 +2149,11 @@ Price: 492.85 USD | Score: 55.87 / 100
       ]
     },
     "sma200": {
-      "value": 443.68816329956053,
+      "value": 443.6881623840332,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "mean last 200 adjusted closes",
       "inputs": [
@@ -2161,11 +2161,11 @@ Price: 492.85 USD | Score: 55.87 / 100
       ]
     },
     "ema20": {
-      "value": 508.97092001100094,
+      "value": 508.97092000802223,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "EMA span 20",
       "inputs": [
@@ -2173,11 +2173,11 @@ Price: 492.85 USD | Score: 55.87 / 100
       ]
     },
     "ema50": {
-      "value": 509.69379699341096,
+      "value": 509.6937968456558,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "EMA span 50",
       "inputs": [
@@ -2185,11 +2185,11 @@ Price: 492.85 USD | Score: 55.87 / 100
       ]
     },
     "rsi14": {
-      "value": 40.64778658291773,
+      "value": 40.64778656229659,
       "unit": "ratio",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "Wilder RSI 14; flat market = 50",
       "inputs": [
@@ -2197,11 +2197,11 @@ Price: 492.85 USD | Score: 55.87 / 100
       ]
     },
     "macd": {
-      "value": -8.653147799069018,
+      "value": -8.653147786001,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "EMA12 - EMA26",
       "inputs": [
@@ -2209,11 +2209,11 @@ Price: 492.85 USD | Score: 55.87 / 100
       ]
     },
     "macd_signal": {
-      "value": -5.046853526986019,
+      "value": -5.046853507858092,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "EMA9 of MACD",
       "inputs": [
@@ -2221,11 +2221,11 @@ Price: 492.85 USD | Score: 55.87 / 100
       ]
     },
     "macd_histogram": {
-      "value": -3.606294272082999,
+      "value": -3.606294278142908,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "MACD - signal",
       "inputs": [
@@ -2233,11 +2233,11 @@ Price: 492.85 USD | Score: 55.87 / 100
       ]
     },
     "bollinger_lower": {
-      "value": 477.2877127261689,
+      "value": 477.28771272616626,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "SMA20 - 2 population std20",
       "inputs": [
@@ -2245,11 +2245,11 @@ Price: 492.85 USD | Score: 55.87 / 100
       ]
     },
     "bollinger_upper": {
-      "value": 551.8409310726593,
+      "value": 551.8409310726619,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "SMA20 + 2 population std20",
       "inputs": [
@@ -2257,11 +2257,11 @@ Price: 492.85 USD | Score: 55.87 / 100
       ]
     },
     "atr14": {
-      "value": 16.487036046304475,
+      "value": 16.487036059840925,
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "Wilder mean true range14",
       "inputs": [
@@ -2273,7 +2273,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "Latest volume / previous 20 sessions mean",
       "inputs": [
@@ -2285,7 +2285,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "Maximum adjusted high last 252 sessions",
       "inputs": [
@@ -2297,7 +2297,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "USD",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "Minimum adjusted low last 252 sessions",
       "inputs": [
@@ -2309,7 +2309,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "close / close63 sessions ago - 1",
       "inputs": [
@@ -2321,29 +2321,19 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Yahoo Finance auto_adjust=True",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "freshness": "fresh",
       "formula": "stock 63-session return factor / benchmark factor - 1; aligned dates",
       "inputs": [
         "adjusted OHLCV"
       ]
     },
-    "dilution_risk": {
+    "capacity_utilization": {
       "value": null,
       "unit": "ratio",
       "source": "Not available from configured providers",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582606+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "historical_pe_min": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582619+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.285565+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -2353,147 +2343,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Not available from configured providers",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582625+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "capital_adequacy": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582629+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "credit_cost": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582634+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "funding_stability": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582638+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "historical_pe_median": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582642+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "pledge_ratio": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582647+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "promoter_ownership": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582651+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "audit_clear": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582655+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "capacity_utilization": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582659+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "historical_pe_max": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582663+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "normalized_roe": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582668+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "competitive_advantage": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582671+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "concentration_risk": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582675+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "regulatory_exposure": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582679+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "recurring_revenue_ratio": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582683+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.285579+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -2503,7 +2353,147 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Not available from configured providers",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582687+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.285583+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "promoter_ownership": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:49.285587+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "funding_stability": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:49.285590+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "credit_cost": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:49.285594+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "concentration_risk": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:49.285598+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "audit_clear": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:49.285601+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "capital_adequacy": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:49.285605+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "recurring_revenue_ratio": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:49.285608+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "historical_pe_median": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:49.285611+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "normalized_roe": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:49.285615+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "competitive_advantage": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:49.285618+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "pledge_ratio": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:49.285621+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "historical_pe_min": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:49.285625+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "dilution_risk": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:49.285628+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "historical_pe_max": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:49.285632+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -2513,7 +2503,17 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "Not available from configured providers",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582691+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.285635+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "regulatory_exposure": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:49.285639+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -2523,7 +2523,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "calculated",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:10.582709+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.285657+00:00",
       "freshness": "derived",
       "formula": "1 / trailing PE",
       "inputs": [
@@ -2535,7 +2535,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "calculated",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:10.582730+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.285681+00:00",
       "freshness": "derived",
       "formula": "annual FCF / market cap",
       "inputs": [
@@ -2548,7 +2548,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "calculated",
       "period": "2026-06-30",
-      "retrieved_at": "2026-11-29T11:02:10.582748+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.285694+00:00",
       "freshness": "derived",
       "formula": "PE / historical EPS CAGR in percentage points; historical proxy, not forecast",
       "inputs": [
@@ -2557,11 +2557,11 @@ Price: 492.85 USD | Score: 55.87 / 100
       ]
     },
     "margin_of_safety": {
-      "value": -3.928629746714262,
+      "value": -3.9295818303028076,
       "unit": "ratio",
       "source": "DCF scenarios",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.582864+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.285811+00:00",
       "freshness": "derived",
       "formula": "1 - price/base fair value",
       "inputs": [
@@ -2575,7 +2575,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "adjusted OHLCV derived",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.582884+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.285827+00:00",
       "freshness": "derived",
       "formula": "price > SMA50",
       "inputs": []
@@ -2585,7 +2585,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "adjusted OHLCV derived",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.582892+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.285834+00:00",
       "freshness": "derived",
       "formula": "price > SMA200",
       "inputs": []
@@ -2595,7 +2595,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "adjusted OHLCV derived",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.582899+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.285840+00:00",
       "freshness": "derived",
       "formula": "MACD histogram > 0",
       "inputs": []
@@ -2605,7 +2605,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "unit": "ratio",
       "source": "adjusted OHLCV derived",
       "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.582906+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.285845+00:00",
       "freshness": "derived",
       "formula": "last completed weekly close > weekly SMA20",
       "inputs": []
@@ -2615,7 +2615,7 @@ Price: 492.85 USD | Score: 55.87 / 100
     {
       "period": "2026-06-30",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "currency": "USD",
       "revenue": 331839000000.0,
       "net_income": 133749000000.0,
@@ -2631,7 +2631,7 @@ Price: 492.85 USD | Score: 55.87 / 100
       "ocf": 182935000000.0,
       "capex": -115948000000.0,
       "fcf": 66987000000.0,
-      "shares": 7427000000.0,
+      "shares": 7428434704.0,
       "dividends": -26445000000.0,
       "operating_income": 155237000000.0,
       "inventory": 1397000000.0,
@@ -2640,7 +2640,7 @@ Price: 492.85 USD | Score: 55.87 / 100
     {
       "period": "2025-06-30",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "currency": "USD",
       "revenue": 281724000000.0,
       "net_income": 101832000000.0,
@@ -2665,7 +2665,7 @@ Price: 492.85 USD | Score: 55.87 / 100
     {
       "period": "2024-06-30",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "currency": "USD",
       "revenue": 245122000000.0,
       "net_income": 88136000000.0,
@@ -2690,7 +2690,7 @@ Price: 492.85 USD | Score: 55.87 / 100
     {
       "period": "2023-06-30",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "currency": "USD",
       "revenue": 211915000000.0,
       "net_income": 72361000000.0,
@@ -2715,7 +2715,7 @@ Price: 492.85 USD | Score: 55.87 / 100
     {
       "period": "2022-06-30",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:09.547706+00:00",
+      "retrieved_at": "2026-11-30T12:23:48.621985+00:00",
       "currency": "USD"
     }
   ],
@@ -2726,26 +2726,31 @@ Price: 492.85 USD | Score: 55.87 / 100
   "news_ids": [],
   "converted_prices": {
     "USD": 492.85,
-    "INR": 45830.12044715881
+    "INR": 45499.911849594115
   },
   "changes": {
+    "fair_value": {
+      "previous": 99.99736748912113,
+      "current": 99.97805431900618,
+      "delta": -0.01931317011495537
+    },
     "new_news": []
   }
 }
 ```
 
 ## TCS.NS — INSUFFICIENT DATA
-Price: 2572.5 INR | Score: N/A / 100
+Price: 2600.2 INR | Score: N/A / 100
 ```json
 {
   "ticker": "TCS.NS",
   "exchange": "NSE",
   "name": "Tata Consultancy Services Limited",
-  "price": 2572.5,
+  "price": 2600.2,
   "score": null,
   "fair_value": 1527.17671499812,
   "currency": "INR",
-  "price_timestamp": "2026-11-27T09:59:10+00:00",
+  "price_timestamp": "2026-11-30T09:59:34+00:00",
   "scores": {
     "total": null,
     "categories": {
@@ -2820,17 +2825,17 @@ Price: 2572.5 INR | Score: N/A / 100
       "valuation": {
         "score": null,
         "maximum": 30,
-        "coverage": 0.1667,
+        "coverage": 0.4167,
         "details": {
           "earnings_yield": {
-            "value": 0.055455781362254625,
-            "quality": 0.6931972670281827,
+            "value": 0.05486501532846231,
+            "quality": 0.6858126916057788,
             "weight": 2
           },
           "fcf_yield": {
-            "value": null,
-            "points": null,
-            "reason": "missing, stale, or undated"
+            "value": 0.05096648783823199,
+            "quality": 0.6370810979778998,
+            "weight": 3
           },
           "margin_of_safety": {
             "value": null,
@@ -2936,11 +2941,11 @@ Price: 2572.5 INR | Score: N/A / 100
   "valuation": {
     "metrics": {
       "earnings_yield": {
-        "value": 0.055455781362254625,
+        "value": 0.05486501532846231,
         "unit": "ratio",
         "source": "calculated",
         "period": "2026-03-31",
-        "retrieved_at": "2026-11-29T11:02:12.674973+00:00",
+        "retrieved_at": "2026-11-30T12:23:50.568417+00:00",
         "freshness": "derived",
         "formula": "1 / trailing PE",
         "inputs": [
@@ -2948,11 +2953,11 @@ Price: 2572.5 INR | Score: N/A / 100
         ]
       },
       "fcf_yield": {
-        "value": null,
+        "value": 0.05096648783823199,
         "unit": "ratio",
         "source": "calculated",
         "period": "2026-03-31",
-        "retrieved_at": "2026-11-29T11:02:12.675002+00:00",
+        "retrieved_at": "2026-11-30T12:23:50.568445+00:00",
         "freshness": "derived",
         "formula": "annual FCF / market cap",
         "inputs": [
@@ -2961,11 +2966,11 @@ Price: 2572.5 INR | Score: N/A / 100
         ]
       },
       "peg": {
-        "value": 3.1666816195676857,
+        "value": 3.2007792668475643,
         "unit": "ratio",
         "source": "calculated",
         "period": "2026-03-31",
-        "retrieved_at": "2026-11-29T11:02:12.675019+00:00",
+        "retrieved_at": "2026-11-30T12:23:50.568458+00:00",
         "freshness": "derived",
         "formula": "PE / historical EPS CAGR in percentage points; historical proxy, not forecast",
         "inputs": [
@@ -3033,17 +3038,17 @@ Price: 2572.5 INR | Score: N/A / 100
     "resistance": 2625.0,
     "entry_range": [
       2420.0,
-      2457.139762061658
+      2457.6333539728225
     ],
-    "invalidation": 2345.7204758766834,
-    "risk_reward": 0.2315023818969296,
+    "invalidation": 2344.7332920543545,
+    "risk_reward": 0.09707743826060844,
     "support_zone": [
-      2401.430118969171,
-      2438.569881030829
+      2401.1833230135885,
+      2438.8166769864115
     ],
     "resistance_zone": [
-      2606.430118969171,
-      2643.569881030829
+      2606.1833230135885,
+      2643.8166769864115
     ],
     "method": "Confirmed 5-bar pivots in last 63 sessions; zones ±0.25 ATR; invalidation support - ATR. Swing scenarios, not price forecasts."
   },
@@ -3075,7 +3080,7 @@ Price: 2572.5 INR | Score: N/A / 100
   },
   "market": {
     "expected_session": null,
-    "last_session": "2026-11-27",
+    "last_session": "2026-11-30",
     "stale": true,
     "condition": "holiday/weekend",
     "calendar": "XBOM",
@@ -3083,41 +3088,41 @@ Price: 2572.5 INR | Score: N/A / 100
   },
   "metrics": {
     "price": {
-      "value": 2572.5,
+      "value": 2600.2,
       "unit": "INR",
       "source": "Yahoo Finance",
-      "period": "2026-11-27T09:59:10+00:00",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30T09:59:34+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": null,
       "inputs": []
     },
     "pe": {
-      "value": 18.032385,
+      "value": 18.226551,
       "unit": "ratio",
       "source": "Yahoo Finance",
-      "period": "2026-11-27T09:59:10+00:00",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30T09:59:34+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
     },
     "forward_pe": {
-      "value": 16.004374,
+      "value": 16.176702,
       "unit": "ratio",
       "source": "Yahoo Finance",
-      "period": "2026-11-27T09:59:10+00:00",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30T09:59:34+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
     },
     "pb": {
-      "value": 7.822382,
+      "value": 7.9066114,
       "unit": "ratio",
       "source": "Yahoo Finance",
-      "period": "2026-11-27T09:59:10+00:00",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30T09:59:34+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -3126,8 +3131,8 @@ Price: 2572.5 INR | Score: N/A / 100
       "value": 12.253,
       "unit": "ratio",
       "source": "Yahoo Finance",
-      "period": "2026-11-27T09:59:10+00:00",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30T09:59:34+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -3137,7 +3142,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "net_income / equity",
       "inputs": [
@@ -3150,7 +3155,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "net_income / assets",
       "inputs": [
@@ -3163,7 +3168,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "operating_income / revenue",
       "inputs": [
@@ -3176,7 +3181,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "net_income / revenue",
       "inputs": [
@@ -3185,11 +3190,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "market_cap": {
-      "value": null,
+      "value": 9407750471680.0,
       "unit": "INR",
       "source": "Yahoo Finance",
-      "period": "2026-11-27T09:59:10+00:00",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30T09:59:34+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -3199,7 +3204,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "shares",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -3211,7 +3216,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -3221,7 +3226,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -3231,7 +3236,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "INR",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -3243,7 +3248,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "INR",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -3254,8 +3259,8 @@ Price: 2572.5 INR | Score: N/A / 100
       "value": 8926709940224.0,
       "unit": "INR",
       "source": "Yahoo Finance",
-      "period": "2026-11-27T09:59:10+00:00",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30T09:59:34+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -3265,7 +3270,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "INR",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -3277,7 +3282,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "INR",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -3289,7 +3294,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "debt / equity",
       "inputs": [
@@ -3302,7 +3307,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "current_assets / current_liabilities",
       "inputs": [
@@ -3315,7 +3320,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "fcf / net_income",
       "inputs": [
@@ -3328,7 +3333,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "ebit / interest",
       "inputs": [
@@ -3341,7 +3346,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "EBIT / (assets - current liabilities)",
       "inputs": [
@@ -3355,7 +3360,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "INR",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -3367,7 +3372,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "(revenue_latest / revenue_1y_ago)^(1/1) - 1",
       "inputs": [
@@ -3380,7 +3385,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "(eps_latest / eps_1y_ago)^(1/1) - 1",
       "inputs": [
@@ -3393,7 +3398,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "(revenue_latest / revenue_3y_ago)^(1/3) - 1",
       "inputs": [
@@ -3406,7 +3411,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "(eps_latest / eps_3y_ago)^(1/3) - 1",
       "inputs": [
@@ -3419,7 +3424,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "(revenue_latest / revenue_5y_ago)^(1/5) - 1",
       "inputs": [
@@ -3432,7 +3437,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "(eps_latest / eps_5y_ago)^(1/5) - 1",
       "inputs": [
@@ -3445,7 +3450,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "Profitable annual periods / observed annual periods",
       "inputs": [
@@ -3457,7 +3462,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "FCF / absolute cash dividends",
       "inputs": [
@@ -3470,7 +3475,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "fresh",
       "formula": "std annual net income / abs mean",
       "inputs": [
@@ -3478,11 +3483,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "sma20": {
-      "value": 2465.4550048828123,
+      "value": 2471.5650024414062,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "mean last 20 adjusted closes",
       "inputs": [
@@ -3490,11 +3495,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "sma50": {
-      "value": 2322.0082763671876,
+      "value": 2329.2303369140627,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "mean last 50 adjusted closes",
       "inputs": [
@@ -3502,11 +3507,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "sma100": {
-      "value": 2298.3308166503907,
+      "value": 2303.9772290039064,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "mean last 100 adjusted closes",
       "inputs": [
@@ -3514,11 +3519,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "sma200": {
-      "value": 2337.6760821533203,
+      "value": 2336.040658569336,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "mean last 200 adjusted closes",
       "inputs": [
@@ -3526,11 +3531,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "ema20": {
-      "value": 2456.5496524586915,
+      "value": 2470.2306332884937,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "EMA span 20",
       "inputs": [
@@ -3538,11 +3543,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "ema50": {
-      "value": 2381.9610835695094,
+      "value": 2390.5194702891954,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "EMA span 50",
       "inputs": [
@@ -3550,11 +3555,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "rsi14": {
-      "value": 62.60722112438169,
+      "value": 64.41959120867757,
       "unit": "ratio",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "Wilder RSI 14; flat market = 50",
       "inputs": [
@@ -3562,11 +3567,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "macd": {
-      "value": 43.86160771719233,
+      "value": 50.026981137249095,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "EMA12 - EMA26",
       "inputs": [
@@ -3574,11 +3579,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "macd_signal": {
-      "value": 35.26488866982059,
+      "value": 38.21730716421389,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "EMA9 of MACD",
       "inputs": [
@@ -3586,11 +3591,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "macd_histogram": {
-      "value": 8.596719047371735,
+      "value": 11.809673973035203,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "MACD - signal",
       "inputs": [
@@ -3598,11 +3603,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "bollinger_lower": {
-      "value": 2328.941377696069,
+      "value": 2322.950040689311,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "SMA20 - 2 population std20",
       "inputs": [
@@ -3610,11 +3615,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "bollinger_upper": {
-      "value": 2601.9686320695555,
+      "value": 2620.1799641935013,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "SMA20 + 2 population std20",
       "inputs": [
@@ -3622,11 +3627,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "atr14": {
-      "value": 74.27952412331649,
+      "value": 75.26670794564532,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "Wilder mean true range14",
       "inputs": [
@@ -3634,11 +3639,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "volume_ratio": {
-      "value": 0.9080770592430819,
+      "value": 1.4642474643911028,
       "unit": "ratio",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "Latest volume / previous 20 sessions mean",
       "inputs": [
@@ -3646,11 +3651,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "high_52w": {
-      "value": 3269.779254579709,
+      "value": 3269.7790009998616,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "Maximum adjusted high last 252 sessions",
       "inputs": [
@@ -3661,8 +3666,8 @@ Price: 2572.5 INR | Score: N/A / 100
       "value": 1955.6242634941125,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "Minimum adjusted low last 252 sessions",
       "inputs": [
@@ -3670,11 +3675,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "momentum_63": {
-      "value": 0.12628495256427197,
+      "value": 0.1515518902926698,
       "unit": "ratio",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "close / close63 sessions ago - 1",
       "inputs": [
@@ -3682,33 +3687,23 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "relative_strength_63": {
-      "value": 0.07030988192823173,
+      "value": 0.06599973765064537,
       "unit": "ratio",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "freshness": "stale",
       "formula": "stock 63-session return factor / benchmark factor - 1; aligned dates",
       "inputs": [
         "adjusted OHLCV"
       ]
     },
-    "dilution_risk": {
+    "capacity_utilization": {
       "value": null,
       "unit": "ratio",
       "source": "Not available from configured providers",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674866+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "historical_pe_min": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674879+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.568322+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -3718,147 +3713,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Not available from configured providers",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674885+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "capital_adequacy": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674890+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "credit_cost": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674894+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "funding_stability": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674898+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "historical_pe_median": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674902+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "pledge_ratio": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674906+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "promoter_ownership": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674911+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "audit_clear": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674916+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "capacity_utilization": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674920+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "historical_pe_max": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674924+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "normalized_roe": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674929+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "competitive_advantage": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674933+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "concentration_risk": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674937+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "regulatory_exposure": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674941+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "recurring_revenue_ratio": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674945+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.568336+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -3868,7 +3723,147 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Not available from configured providers",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674950+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.568340+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "promoter_ownership": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:50.568344+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "funding_stability": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:50.568348+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "credit_cost": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:50.568352+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "concentration_risk": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:50.568355+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "audit_clear": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:50.568359+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "capital_adequacy": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:50.568363+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "recurring_revenue_ratio": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:50.568367+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "historical_pe_median": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:50.568371+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "normalized_roe": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:50.568374+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "competitive_advantage": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:50.568378+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "pledge_ratio": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:50.568381+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "historical_pe_min": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:50.568385+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "dilution_risk": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:50.568388+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "historical_pe_max": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:50.568392+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -3878,17 +3873,27 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Not available from configured providers",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.674954+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.568395+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "regulatory_exposure": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:50.568399+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
     },
     "earnings_yield": {
-      "value": 0.055455781362254625,
+      "value": 0.05486501532846231,
       "unit": "ratio",
       "source": "calculated",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.674973+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.568417+00:00",
       "freshness": "derived",
       "formula": "1 / trailing PE",
       "inputs": [
@@ -3896,11 +3901,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "fcf_yield": {
-      "value": null,
+      "value": 0.05096648783823199,
       "unit": "ratio",
       "source": "calculated",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.675002+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.568445+00:00",
       "freshness": "derived",
       "formula": "annual FCF / market cap",
       "inputs": [
@@ -3909,11 +3914,11 @@ Price: 2572.5 INR | Score: N/A / 100
       ]
     },
     "peg": {
-      "value": 3.1666816195676857,
+      "value": 3.2007792668475643,
       "unit": "ratio",
       "source": "calculated",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.675019+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.568458+00:00",
       "freshness": "derived",
       "formula": "PE / historical EPS CAGR in percentage points; historical proxy, not forecast",
       "inputs": [
@@ -3926,7 +3931,7 @@ Price: 2572.5 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "DCF scenarios",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.675135+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.568595+00:00",
       "freshness": "derived",
       "formula": "1 - price/base fair value",
       "inputs": [
@@ -3939,8 +3944,8 @@ Price: 2572.5 INR | Score: N/A / 100
       "value": 1.0,
       "unit": "ratio",
       "source": "adjusted OHLCV derived",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.675155+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.568613+00:00",
       "freshness": "stale",
       "formula": "price > SMA50",
       "inputs": []
@@ -3949,8 +3954,8 @@ Price: 2572.5 INR | Score: N/A / 100
       "value": 1.0,
       "unit": "ratio",
       "source": "adjusted OHLCV derived",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.675163+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.568620+00:00",
       "freshness": "stale",
       "formula": "price > SMA200",
       "inputs": []
@@ -3959,8 +3964,8 @@ Price: 2572.5 INR | Score: N/A / 100
       "value": 1.0,
       "unit": "ratio",
       "source": "adjusted OHLCV derived",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.675170+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.568626+00:00",
       "freshness": "stale",
       "formula": "MACD histogram > 0",
       "inputs": []
@@ -3969,8 +3974,8 @@ Price: 2572.5 INR | Score: N/A / 100
       "value": 1.0,
       "unit": "ratio",
       "source": "adjusted OHLCV derived",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.675177+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.568632+00:00",
       "freshness": "stale",
       "formula": "last completed weekly close > weekly SMA20",
       "inputs": []
@@ -3980,7 +3985,7 @@ Price: 2572.5 INR | Score: N/A / 100
     {
       "period": "2026-03-31",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "currency": "INR",
       "revenue": 2670210000000.0,
       "net_income": 492100000000.0,
@@ -4004,7 +4009,7 @@ Price: 2572.5 INR | Score: N/A / 100
     {
       "period": "2025-03-31",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "currency": "INR",
       "revenue": 2553240000000.0,
       "net_income": 485530000000.0,
@@ -4028,7 +4033,7 @@ Price: 2572.5 INR | Score: N/A / 100
     {
       "period": "2024-03-31",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "currency": "INR",
       "revenue": 2408930000000.0,
       "net_income": 459080000000.0,
@@ -4052,7 +4057,7 @@ Price: 2572.5 INR | Score: N/A / 100
     {
       "period": "2023-03-31",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "currency": "INR",
       "revenue": 2254580000000.0,
       "net_income": 421470000000.0,
@@ -4076,7 +4081,7 @@ Price: 2572.5 INR | Score: N/A / 100
     {
       "period": "2022-03-31",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:10.760292+00:00",
+      "retrieved_at": "2026-11-30T12:23:49.390600+00:00",
       "currency": "INR"
     }
   ],
@@ -4086,27 +4091,32 @@ Price: 2572.5 INR | Score: N/A / 100
   ],
   "news_ids": [],
   "converted_prices": {
-    "USD": 27.66426561025107,
-    "INR": 2572.5
+    "USD": 28.165078082704717,
+    "INR": 2600.2
   },
   "changes": {
+    "price": {
+      "previous": 2572.5,
+      "current": 2600.2,
+      "delta": 27.699999999999818
+    },
     "new_news": []
   }
 }
 ```
 
 ## HDFCBANK.NS — INSUFFICIENT DATA
-Price: 857.25 INR | Score: N/A / 100
+Price: 874.3 INR | Score: N/A / 100
 ```json
 {
   "ticker": "HDFCBANK.NS",
   "exchange": "NSE",
   "name": "HDFC Bank Limited",
-  "price": 857.25,
+  "price": 874.3,
   "score": null,
   "fair_value": null,
   "currency": "INR",
-  "price_timestamp": "2026-11-27T09:59:10+00:00",
+  "price_timestamp": "2026-11-30T09:59:34+00:00",
   "scores": {
     "total": null,
     "categories": {
@@ -4262,11 +4272,11 @@ Price: 857.25 INR | Score: N/A / 100
   "valuation": {
     "metrics": {
       "earnings_yield": {
-        "value": 0.05336832872542289,
+        "value": 0.05232757775328614,
         "unit": "ratio",
         "source": "calculated",
         "period": "2026-03-31",
-        "retrieved_at": "2026-11-29T11:02:13.526258+00:00",
+        "retrieved_at": "2026-11-30T12:23:51.333584+00:00",
         "freshness": "derived",
         "formula": "1 / trailing PE",
         "inputs": [
@@ -4274,11 +4284,11 @@ Price: 857.25 INR | Score: N/A / 100
         ]
       },
       "fcf_yield": {
-        "value": 0.08055423121017834,
+        "value": 0.0789833197144676,
         "unit": "ratio",
         "source": "calculated",
         "period": "2026-03-31",
-        "retrieved_at": "2026-11-29T11:02:13.526279+00:00",
+        "retrieved_at": "2026-11-30T12:23:51.333605+00:00",
         "freshness": "derived",
         "formula": "annual FCF / market cap",
         "inputs": [
@@ -4291,7 +4301,7 @@ Price: 857.25 INR | Score: N/A / 100
         "unit": "ratio",
         "source": "calculated",
         "period": "2026-03-31",
-        "retrieved_at": "2026-11-29T11:02:13.526295+00:00",
+        "retrieved_at": "2026-11-30T12:23:51.333618+00:00",
         "freshness": "derived",
         "formula": "PE / historical EPS CAGR in percentage points; historical proxy, not forecast",
         "inputs": [
@@ -4339,13 +4349,13 @@ Price: 857.25 INR | Score: N/A / 100
     "resistance": null,
     "entry_range": [
       804.2000122070312,
-      814.4013561474503
+      814.2816168585978
     ],
-    "invalidation": 783.7973243261931,
+    "invalidation": 784.0368029038981,
     "risk_reward": null,
     "support_zone": [
-      799.0993402368217,
-      809.3006841772408
+      799.159209881248,
+      809.2408145328145
     ],
     "resistance_zone": null,
     "method": "Confirmed 5-bar pivots in last 63 sessions; zones ±0.25 ATR; invalidation support - ATR. Swing scenarios, not price forecasts."
@@ -4378,7 +4388,7 @@ Price: 857.25 INR | Score: N/A / 100
   },
   "market": {
     "expected_session": null,
-    "last_session": "2026-11-27",
+    "last_session": "2026-11-30",
     "stale": true,
     "condition": "holiday/weekend",
     "calendar": "XBOM",
@@ -4386,41 +4396,41 @@ Price: 857.25 INR | Score: N/A / 100
   },
   "metrics": {
     "price": {
-      "value": 857.25,
+      "value": 874.3,
       "unit": "INR",
       "source": "Yahoo Finance",
-      "period": "2026-11-27T09:59:10+00:00",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30T09:59:34+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": null,
       "inputs": []
     },
     "pe": {
-      "value": 18.737705,
+      "value": 19.110382,
       "unit": "ratio",
       "source": "Yahoo Finance",
-      "period": "2026-11-27T09:59:10+00:00",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30T09:59:34+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
     },
     "forward_pe": {
-      "value": 13.989243,
+      "value": 14.267477,
       "unit": "ratio",
       "source": "Yahoo Finance",
-      "period": "2026-11-27T09:59:10+00:00",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30T09:59:34+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
     },
     "pb": {
-      "value": 2.1711383,
+      "value": 2.2143202,
       "unit": "ratio",
       "source": "Yahoo Finance",
-      "period": "2026-11-27T09:59:10+00:00",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30T09:59:34+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -4429,8 +4439,8 @@ Price: 857.25 INR | Score: N/A / 100
       "value": null,
       "unit": "ratio",
       "source": "Yahoo Finance",
-      "period": "2026-11-27T09:59:10+00:00",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30T09:59:34+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -4440,7 +4450,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "net_income / equity",
       "inputs": [
@@ -4453,7 +4463,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "net_income / assets",
       "inputs": [
@@ -4466,7 +4476,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "operating_income / revenue",
       "inputs": [
@@ -4479,7 +4489,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "net_income / revenue",
       "inputs": [
@@ -4488,11 +4498,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "market_cap": {
-      "value": 13230543994880.0,
+      "value": 13493688336384.0,
       "unit": "INR",
       "source": "Yahoo Finance",
-      "period": "2026-11-27T09:59:10+00:00",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30T09:59:34+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -4502,7 +4512,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "shares",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -4514,7 +4524,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -4524,7 +4534,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -4534,7 +4544,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "INR",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -4546,7 +4556,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "INR",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -4557,8 +4567,8 @@ Price: 857.25 INR | Score: N/A / 100
       "value": 16752307077120.0,
       "unit": "INR",
       "source": "Yahoo Finance",
-      "period": "2026-11-27T09:59:10+00:00",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30T09:59:34+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "snapshot",
       "formula": null,
       "inputs": []
@@ -4568,7 +4578,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "INR",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -4580,7 +4590,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "INR",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -4592,7 +4602,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "debt / equity",
       "inputs": [
@@ -4605,7 +4615,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "current_assets / current_liabilities",
       "inputs": [
@@ -4618,7 +4628,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "fcf / net_income",
       "inputs": [
@@ -4631,7 +4641,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "ebit / interest",
       "inputs": [
@@ -4644,7 +4654,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "EBIT / (assets - current liabilities)",
       "inputs": [
@@ -4658,7 +4668,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "INR",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "Latest annual statement value",
       "inputs": [
@@ -4670,7 +4680,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "(revenue_latest / revenue_1y_ago)^(1/1) - 1",
       "inputs": [
@@ -4683,7 +4693,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "(eps_latest / eps_1y_ago)^(1/1) - 1",
       "inputs": [
@@ -4696,7 +4706,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "(revenue_latest / revenue_3y_ago)^(1/3) - 1",
       "inputs": [
@@ -4709,7 +4719,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "(eps_latest / eps_3y_ago)^(1/3) - 1",
       "inputs": [
@@ -4722,7 +4732,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "(revenue_latest / revenue_5y_ago)^(1/5) - 1",
       "inputs": [
@@ -4735,7 +4745,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "(eps_latest / eps_5y_ago)^(1/5) - 1",
       "inputs": [
@@ -4748,7 +4758,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "Profitable annual periods / observed annual periods",
       "inputs": [
@@ -4760,7 +4770,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "FCF / absolute cash dividends",
       "inputs": [
@@ -4773,7 +4783,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Yahoo Finance",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "fresh",
       "formula": "std annual net income / abs mean",
       "inputs": [
@@ -4781,11 +4791,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "sma20": {
-      "value": 789.9125,
+      "value": 799.4625,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "mean last 20 adjusted closes",
       "inputs": [
@@ -4793,11 +4803,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "sma50": {
-      "value": 743.8989990234375,
+      "value": 747.0539990234375,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "mean last 50 adjusted closes",
       "inputs": [
@@ -4805,11 +4815,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "sma100": {
-      "value": 745.0349993896484,
+      "value": 745.4794995117187,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "mean last 100 adjusted closes",
       "inputs": [
@@ -4817,11 +4827,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "sma200": {
-      "value": 771.9001684570312,
+      "value": 771.5837048339844,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "mean last 200 adjusted closes",
       "inputs": [
@@ -4829,11 +4839,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "ema20": {
-      "value": 800.3639737874777,
+      "value": 807.4054989308577,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "EMA span 20",
       "inputs": [
@@ -4841,11 +4851,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "ema50": {
-      "value": 763.2056228041928,
+      "value": 767.5622645605243,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "EMA span 50",
       "inputs": [
@@ -4853,11 +4863,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "rsi14": {
-      "value": 70.98587828675852,
+      "value": 73.64702587260035,
       "unit": "ratio",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "Wilder RSI 14; flat market = 50",
       "inputs": [
@@ -4865,11 +4875,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "macd": {
-      "value": 34.627958190491654,
+      "value": 36.17667261163626,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "EMA12 - EMA26",
       "inputs": [
@@ -4877,11 +4887,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "macd_signal": {
-      "value": 29.143446710723495,
+      "value": 30.55009189090605,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "EMA9 of MACD",
       "inputs": [
@@ -4889,11 +4899,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "macd_histogram": {
-      "value": 5.484511479768159,
+      "value": 5.626580720730214,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "MACD - signal",
       "inputs": [
@@ -4901,11 +4911,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "bollinger_lower": {
-      "value": 682.8505426976313,
+      "value": 698.2278381059592,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "SMA20 - 2 population std20",
       "inputs": [
@@ -4913,11 +4923,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "bollinger_upper": {
-      "value": 896.9744573023687,
+      "value": 900.6971618940407,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "SMA20 + 2 population std20",
       "inputs": [
@@ -4925,11 +4935,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "atr14": {
-      "value": 20.40268788083811,
+      "value": 20.163209303133154,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "Wilder mean true range14",
       "inputs": [
@@ -4937,11 +4947,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "volume_ratio": {
-      "value": 0.7573339652454183,
+      "value": 0.9686613966319045,
       "unit": "ratio",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "Latest volume / previous 20 sessions mean",
       "inputs": [
@@ -4952,8 +4962,8 @@ Price: 857.25 INR | Score: N/A / 100
       "value": 1000.9449320171519,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "Maximum adjusted high last 252 sessions",
       "inputs": [
@@ -4964,8 +4974,8 @@ Price: 857.25 INR | Score: N/A / 100
       "value": 669.2000122070312,
       "unit": "INR",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "Minimum adjusted low last 252 sessions",
       "inputs": [
@@ -4973,11 +4983,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "momentum_63": {
-      "value": 0.17835051546391756,
+      "value": 0.2022826913045468,
       "unit": "ratio",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "close / close63 sessions ago - 1",
       "inputs": [
@@ -4985,33 +4995,23 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "relative_strength_63": {
-      "value": 0.1197878460551356,
+      "value": 0.11296159931345207,
       "unit": "ratio",
       "source": "Yahoo Finance auto_adjust=True",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "freshness": "stale",
       "formula": "stock 63-session return factor / benchmark factor - 1; aligned dates",
       "inputs": [
         "adjusted OHLCV"
       ]
     },
-    "dilution_risk": {
+    "capacity_utilization": {
       "value": null,
       "unit": "ratio",
       "source": "Not available from configured providers",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526156+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "historical_pe_min": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526168+00:00",
+      "retrieved_at": "2026-11-30T12:23:51.333468+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -5021,147 +5021,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Not available from configured providers",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526174+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "capital_adequacy": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526179+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "credit_cost": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526184+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "funding_stability": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526188+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "historical_pe_median": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526192+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "pledge_ratio": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526196+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "promoter_ownership": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526200+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "audit_clear": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526204+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "capacity_utilization": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526208+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "historical_pe_max": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526212+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "normalized_roe": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526217+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "competitive_advantage": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526220+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "concentration_risk": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526224+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "regulatory_exposure": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526228+00:00",
-      "freshness": "unknown",
-      "formula": null,
-      "inputs": []
-    },
-    "recurring_revenue_ratio": {
-      "value": null,
-      "unit": "ratio",
-      "source": "Not available from configured providers",
-      "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526232+00:00",
+      "retrieved_at": "2026-11-30T12:23:51.333482+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -5171,7 +5031,147 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Not available from configured providers",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526237+00:00",
+      "retrieved_at": "2026-11-30T12:23:51.333486+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "promoter_ownership": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:51.333490+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "funding_stability": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:51.333494+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "credit_cost": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:51.333497+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "concentration_risk": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:51.333524+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "audit_clear": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:51.333528+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "capital_adequacy": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:51.333531+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "recurring_revenue_ratio": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:51.333535+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "historical_pe_median": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:51.333538+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "normalized_roe": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:51.333542+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "competitive_advantage": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:51.333545+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "pledge_ratio": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:51.333549+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "historical_pe_min": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:51.333552+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "dilution_risk": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:51.333556+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "historical_pe_max": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:51.333559+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
@@ -5181,17 +5181,27 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "Not available from configured providers",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526240+00:00",
+      "retrieved_at": "2026-11-30T12:23:51.333563+00:00",
+      "freshness": "unknown",
+      "formula": null,
+      "inputs": []
+    },
+    "regulatory_exposure": {
+      "value": null,
+      "unit": "ratio",
+      "source": "Not available from configured providers",
+      "period": null,
+      "retrieved_at": "2026-11-30T12:23:51.333566+00:00",
       "freshness": "unknown",
       "formula": null,
       "inputs": []
     },
     "earnings_yield": {
-      "value": 0.05336832872542289,
+      "value": 0.05232757775328614,
       "unit": "ratio",
       "source": "calculated",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:13.526258+00:00",
+      "retrieved_at": "2026-11-30T12:23:51.333584+00:00",
       "freshness": "derived",
       "formula": "1 / trailing PE",
       "inputs": [
@@ -5199,11 +5209,11 @@ Price: 857.25 INR | Score: N/A / 100
       ]
     },
     "fcf_yield": {
-      "value": 0.08055423121017834,
+      "value": 0.0789833197144676,
       "unit": "ratio",
       "source": "calculated",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:13.526279+00:00",
+      "retrieved_at": "2026-11-30T12:23:51.333605+00:00",
       "freshness": "derived",
       "formula": "annual FCF / market cap",
       "inputs": [
@@ -5216,7 +5226,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "calculated",
       "period": "2026-03-31",
-      "retrieved_at": "2026-11-29T11:02:13.526295+00:00",
+      "retrieved_at": "2026-11-30T12:23:51.333618+00:00",
       "freshness": "derived",
       "formula": "PE / historical EPS CAGR in percentage points; historical proxy, not forecast",
       "inputs": [
@@ -5229,7 +5239,7 @@ Price: 857.25 INR | Score: N/A / 100
       "unit": "ratio",
       "source": "DCF scenarios",
       "period": null,
-      "retrieved_at": "2026-11-29T11:02:13.526332+00:00",
+      "retrieved_at": "2026-11-30T12:23:51.333652+00:00",
       "freshness": "derived",
       "formula": "1 - price/base fair value",
       "inputs": [
@@ -5242,8 +5252,8 @@ Price: 857.25 INR | Score: N/A / 100
       "value": 1.0,
       "unit": "ratio",
       "source": "adjusted OHLCV derived",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:13.526348+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:51.333667+00:00",
       "freshness": "stale",
       "formula": "price > SMA50",
       "inputs": []
@@ -5252,8 +5262,8 @@ Price: 857.25 INR | Score: N/A / 100
       "value": 1.0,
       "unit": "ratio",
       "source": "adjusted OHLCV derived",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:13.526355+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:51.333674+00:00",
       "freshness": "stale",
       "formula": "price > SMA200",
       "inputs": []
@@ -5262,8 +5272,8 @@ Price: 857.25 INR | Score: N/A / 100
       "value": 1.0,
       "unit": "ratio",
       "source": "adjusted OHLCV derived",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:13.526362+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:51.333679+00:00",
       "freshness": "stale",
       "formula": "MACD histogram > 0",
       "inputs": []
@@ -5272,8 +5282,8 @@ Price: 857.25 INR | Score: N/A / 100
       "value": 1.0,
       "unit": "ratio",
       "source": "adjusted OHLCV derived",
-      "period": "2026-11-27",
-      "retrieved_at": "2026-11-29T11:02:13.526368+00:00",
+      "period": "2026-11-30",
+      "retrieved_at": "2026-11-30T12:23:51.333684+00:00",
       "freshness": "stale",
       "formula": "last completed weekly close > weekly SMA20",
       "inputs": []
@@ -5283,7 +5293,7 @@ Price: 857.25 INR | Score: N/A / 100
     {
       "period": "2026-03-31",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "currency": "INR",
       "revenue": 2495617500000.0,
       "net_income": 704793400000.0,
@@ -5303,7 +5313,7 @@ Price: 857.25 INR | Score: N/A / 100
     {
       "period": "2025-03-31",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "currency": "INR",
       "revenue": 2371508200000.0,
       "net_income": 673508300000.0,
@@ -5323,7 +5333,7 @@ Price: 857.25 INR | Score: N/A / 100
     {
       "period": "2024-03-31",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "currency": "INR",
       "revenue": 1986934300000.0,
       "net_income": 622656600000.0,
@@ -5343,7 +5353,7 @@ Price: 857.25 INR | Score: N/A / 100
     {
       "period": "2023-03-31",
       "source": "Yahoo Finance",
-      "retrieved_at": "2026-11-29T11:02:12.851444+00:00",
+      "retrieved_at": "2026-11-30T12:23:50.675162+00:00",
       "currency": "INR",
       "revenue": 1205375000000.0,
       "net_income": 495446900000.0,
@@ -5367,10 +5377,15 @@ Price: 857.25 INR | Score: N/A / 100
   ],
   "news_ids": [],
   "converted_prices": {
-    "USD": 9.218733408897076,
-    "INR": 857.25
+    "USD": 9.470320655222189,
+    "INR": 874.3
   },
   "changes": {
+    "price": {
+      "previous": 857.25,
+      "current": 874.3,
+      "delta": 17.049999999999955
+    },
     "new_news": []
   }
 }
