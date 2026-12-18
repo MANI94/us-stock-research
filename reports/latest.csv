@@ -1,5 +1,5 @@
 ticker,name,exchange,currency,price,price_timestamp,score,verdict,fair_value,news_overlay,fundamentals_score,fundamentals_coverage,valuation_score,valuation_coverage,technicals_score,technicals_coverage,risk_score,risk_coverage
-AAPL,Apple Inc.,NASDAQ,USD,326.57,2026-12-16T21:00:01+00:00,,INSUFFICIENT DATA,107.89030830441632,No material catalyst,,0.4706,5.29,0.8333,15.83,1.0,,0.5
-MSFT,Microsoft Corporation,NASDAQ,USD,422.29,2026-12-16T21:00:00+00:00,,INSUFFICIENT DATA,99.99736748912113,No material catalyst,,0.4706,5.81,0.8333,0.89,1.0,12.49,0.7143
-TCS.NS,Tata Consultancy Services Limited,NSE,INR,2497.9,2026-12-17T08:55:06+00:00,,INSUFFICIENT DATA,1527.17671499812,No material catalyst,,0.4706,,0.1667,,0.0,14.58,0.7143
-HDFCBANK.NS,HDFC Bank Limited,NSE,INR,875.1,2026-12-17T08:55:05+00:00,,INSUFFICIENT DATA,,No material catalyst,,0.2857,,0.0,,0.0,,0.0
+AAPL,Apple Inc.,NASDAQ,USD,328.73,2026-12-17T21:00:01+00:00,,INSUFFICIENT DATA,107.89030830441632,No material catalyst,,0.4706,5.25,0.8333,15.32,1.0,,0.5
+MSFT,Microsoft Corporation,NASDAQ,USD,439.2,2026-12-17T21:00:01+00:00,,INSUFFICIENT DATA,99.97805431900618,No material catalyst,,0.4706,5.58,0.8333,1.9,1.0,12.49,0.7143
+TCS.NS,Tata Consultancy Services Limited,NSE,INR,2505.6,2026-12-18T08:51:28+00:00,,INSUFFICIENT DATA,1527.17671499812,No material catalyst,,0.4706,,0.4167,,0.0,14.58,0.7143
+HDFCBANK.NS,HDFC Bank Limited,NSE,INR,880.7,2026-12-18T08:51:30+00:00,,INSUFFICIENT DATA,,No material catalyst,,0.2857,,0.0,,0.0,,0.0
